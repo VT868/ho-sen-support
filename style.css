@@ -1,0 +1,23 @@
+@font-face{font-family:Baloo;src:url(f/Baloo2-ExtraBold.woff2) format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:BeVN;src:url(f/BeVietnamPro-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:BeVN;src:url(f/BeVietnamPro-SemiBold.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:#bfe6da;color:#0c2b28;font:400 17px/1.65 BeVN,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+main,header,footer{max-width:680px;margin:0 auto;padding-inline:20px}
+header{padding-block:36px 8px;display:flex;gap:16px;align-items:center}
+header img{width:76px;height:76px;border-radius:18px}
+h1,h2{font-family:Baloo,system-ui,sans-serif;font-weight:800;line-height:1.15;text-wrap:balance;margin:0}
+h1{font-size:34px}
+h2{font-size:24px;margin:34px 0 10px}
+header p{margin:2px 0 0;color:#46615d}
+section{background:#fff;border-radius:24px;padding:6px 22px;margin-block:12px}
+section>div{padding-block:16px;border-top:1px solid #e3ecea}
+section>div:first-child{border-top:0}
+section p{margin:0}
+section p+p{margin-top:12px}
+b{font-weight:600}
+a{color:#0c5c4e;text-underline-offset:3px}
+.go{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:24px;background:#0c2b28;color:#fff;font-weight:600;text-decoration:none}
+a:focus-visible{outline:3px solid #0c2b28;outline-offset:3px}
+footer{padding-block:28px 48px;color:#46615d;font-size:15px}
